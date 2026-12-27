@@ -1,6 +1,6 @@
 {
   "day": "2026-12-27",
-  "checkHour": 15,
+  "checkHour": 22,
   "ok": true,
   "latestPeriod": 115000312,
   "latestDate": "2026-12-26",
@@ -15,10 +15,10 @@
   "publicationVersion": "539-signed-publication-v1-20261019",
   "publicationMode": "signed_verified_archive",
   "publicationFullAuditAt": "2026-12-26T16:23:57.569Z",
-  "historyReceiptId": "c5020ffe56f8958bbda9e748c8dd583b31c48df4814ca20c7a1304ca56ce3743",
+  "historyReceiptId": "97159d2569aca2d1d71ef578f0ea922fc6d1db26ec37c36e7a8d6188e2c3396f",
   "historicalReviewsVerified": true,
   "fiftyReviewCount": 39,
   "sixReviewCount": 39,
-  "key": "[\"2026-12-27\",15,true,115000312,115000313,\"4a843656afc396fdf943972cf2e7ce798646993000a81aee67d28c5e88b0c0d3\",\"e3f0e39a8262130ab69250d8e5451f2aca6d4d562c822fe2f1d80acf33ac6796\",\"55c3ced7d5fad0b0a8cd3bbac9a360de6b60c6f1459168046b30e541e1787d49\",\"ba45e41bbdfdaba2bf943e92747f1e62454f5b73a5aee3ae894f656ab70005d9\",\"3e196d00bb8125739737528aa67498a387c86eac79463153065606b2c055d5e4\",\"19bd69303b4f5d0b2353d2eeb79ba497a14d0fec2e9ef86cecd89af7064103c0\",\"c5020ffe56f8958bbda9e748c8dd583b31c48df4814ca20c7a1304ca56ce3743\",null]",
-  "checkedAt": "2026-12-27T07:13:28.233Z"
+  "key": "[\"2026-12-27\",22,true,115000312,115000313,\"4a843656afc396fdf943972cf2e7ce798646993000a81aee67d28c5e88b0c0d3\",\"e3f0e39a8262130ab69250d8e5451f2aca6d4d562c822fe2f1d80acf33ac6796\",\"55c3ced7d5fad0b0a8cd3bbac9a360de6b60c6f1459168046b30e541e1787d49\",\"ba45e41bbdfdaba2bf943e92747f1e62454f5b73a5aee3ae894f656ab70005d9\",\"3e196d00bb8125739737528aa67498a387c86eac79463153065606b2c055d5e4\",\"19bd69303b4f5d0b2353d2eeb79ba497a14d0fec2e9ef86cecd89af7064103c0\",\"97159d2569aca2d1d71ef578f0ea922fc6d1db26ec37c36e7a8d6188e2c3396f\",null]",
+  "checkedAt": "2026-12-27T14:35:01.146Z"
 }
